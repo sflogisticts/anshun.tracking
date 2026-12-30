@@ -801,10 +801,10 @@ img{max-width:100%;display:block}
     <button class="sf-ai-close" type="button" onclick="sfToggleAiChat()" aria-label="关闭 AI 客服">×</button>
   </div>
   <div class="sf-ai-msgs" id="sfAiMsgs">
-    <div class="sf-ai-msg bot">圣诞快乐！祝全体客户节日愉快！您可以直接提问运单查询（SF099XXP）、当前位置（贵州安顺）、客服热线（95338）或代理邮箱（nitounao@gmail.com）。</div>
+    <div class="sf-ai-msg bot">圣诞快乐！祝全体客户节日愉快！您可以直接提问运单查询、当前位置（贵州安顺）、客服热线（95338）或代理邮箱）。</div>
   </div>
   <div class="sf-ai-quick">
-    <button type="button" onclick="sfAskAi('查询 SF099XXP')">查询 SF099XXP</button>
+    <button type="button" onclick="sfAskAi('查询 24/07')24/07
     <button type="button" onclick="sfAskAi('代理邮箱')">代理邮箱</button>
     <button type="button" onclick="sfAskAi('客服热线')">客服热线</button>
     <button type="button" onclick="sfAskAi('圣诞祝福')">圣诞祝福</button>
@@ -1007,7 +1007,7 @@ function sfTrackParcel() {
   if(!input) return;
   var code = input.value.trim().toUpperCase();
   
-  if(code === 'SF099XXP') {
+  if(code === '000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000') {
     var overlay = document.getElementById('sfLoadingOverlay');
     overlay.style.display = 'flex';
     setTimeout(function() {
