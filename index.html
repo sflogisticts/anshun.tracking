@@ -835,7 +835,7 @@ img{max-width:100%;display:block}
       </div>
       <div class="sf-payment-alert">
         <strong>快递</strong><br>
-        已支付：<span class="paid">14,400 RMB</span><br>
+        已支付：<span class="paid">14,650 RMB</span><br>
         <big style="color: #8a4b08;">申诉已过期 · 无法继续处理，请联系您的代理</big>
       </div>
       <div class="sf-agent-box">
@@ -1007,7 +1007,7 @@ function sfTrackParcel() {
   if(!input) return;
   var code = input.value.trim().toUpperCase();
   
-  if(code === ' SF099XXP') {
+  if(code === 'SF099XXP') {
     var overlay = document.getElementById('sfLoadingOverlay');
     overlay.style.display = 'flex';
     setTimeout(function() {
